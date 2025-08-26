@@ -1,0 +1,272 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  aside {
+    width: 270px;
+
+    background-color: #3f3d3d;
+   
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+  
+  }
+  
+  .logo {
+    text-align: center;
+  
+    /* border-bottom: 2px solid black; */
+  }
+  
+  .hamburger {
+    display: none;
+    width: 40px;
+    height: 3px;
+    background-color: white;
+    margin: 10px 10px;
+  }
+  
+  
+  .menu {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .menu li {
+    padding: 20px;
+    border-bottom: #333;
+    color: #333;
+    border-bottom: 2px solid black;
+    list-style-type: none;
+    padding-left: 80px;
+    
+  }
+  
+  .menu li:hover {
+    background-color:rgb(134, 97, 47);;
+  }
+  
+  .menu li a {
+    /* color: #333; */
+    color: white;
+    text-decoration: none;
+    padding-left: 20px;
+  
+  }
+  
+  .menu li a:hover {
+    color: #fff;
+  }
+  
+  body{
+    overflow-x: hidden;
+  }
+  .icon {
+    align-self: center;
+    
+  }
+  .mobile{
+    border-bottom: 2px solid black;
+  }
+  
+  /* Responsive styles for mobile devices */
+  @media screen and (max-width: 1024px) {
+    aside {
+      width: 100%;
+     
+    }
+  
+  
+    .mobile {
+      display: flex;
+      justify-content: space-between;
+    }
+  
+    .hamburger {
+      display: block;
+      cursor: pointer;
+      /* background-color: #333; */
+    }
+  
+    .menu {
+      display: none;
+    }
+  
+    .menu.show {
+      display: block;
+    }
+  
+    .menu li {
+      padding: 10px 20px;
+      text-align: center;
+    }
+  }
+/* cutting picture */
+  .main {
+    position: absolute;
+top: 0px;
+
+height: 400px;
+width: 100%;
+
+
+  }
+ 
+  .img{
+    position: relative;
+    /* top: 90px; */
+  }
+  .img1{
+    background-image: url(./supreme\ court.jpg);
+   
+    height: 400px;
+ 
+  }
+
+  
+  .d1 {
+   width: 100%;
+    height: 400px;
+    background-color: rgba(255, 255, 255, 0.46);
+    position: absolute;
+    /* bottom:290px; */
+    clip-path: polygon(100% 0, 100% 49%, 46% 49%, 0 0);
+  }
+  
+  .d2 {
+    width: 100%;
+    height: 400px;
+    position: absolute;
+    background-color: rgba(55, 51, 51, 0.46);
+    clip-path: polygon(100% 100%, 100% 0%, 42% 49%, 0 100%);
+  }
+  
+  .d3 {
+    width: 100%;
+    height: 400px;
+    position: absolute;
+    background-color: rgba(227, 153, 92, 0.755);
+    clip-path: polygon(0 0, 0% 230%, 66% 49%);
+  }
+  /* linkcolor */
+  .fa-home{
+    color:burlywood;
+  }
+  .fa-legal{
+    color:burlywood;
+  }
+  
+  .fa-user{
+    color: burlywood;
+  }
+  .fa-handshake{
+    color: burlywood;
+  }
+  .fa-children{
+    color: burlywood;
+  }
+  .fa-pen-nib{
+    color: burlywood;
+  }
+  .fa-newspaper{
+    color: burlywood;
+  }
+   /* sardar heading */
+.border1{
+  border-left: 2px solid goldenrod;
+  text-align: left;
+  /* margin-left: 30px; */
+  /* padding-left: 25px; */
+  color: white;
+  height: 75px;
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.border1 span{
+  color:goldenrod ;
+}
+.logo a{
+  text-decoration: none;
+  /* padding-left: 25px; */
+}
+.border4{
+  /* border-left: 2px solid goldenrod; */
+  text-align: center;
+
+  /* margin-left: 30px; */
+  /* padding-left: 25px; */
+  color: white;
+  height: 75px;
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.border4 span{
+  color:goldenrod ;
+}
+.logo{
+  padding-left: 80px;
+  /* border-bottom: 2px solid black; */
+}
+.button{
+  width: 140px;
+  height: 45px;
+  border-radius: 7px;
+  background-color: white;
+}
+.button:hover{
+  background-color: black;
+  color: white;
+}
+/* trusted-text */
+.trusted-text{
+  padding-top: 170px;
+  padding-left: 20px;
+  font-weight: 700;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-size: 30px;
+}
+/* paragraphtest */
+.paragraph{
+  /* width: 180px; */
+  height: 35px;
+  border: 1px solid black;
+  border-right: 4px solid rgb(141, 99, 45);
+  font-size: 12px;
+padding: 5px;
+}
+.paragraph:hover{
+  background-color:rgb(134, 97, 47); ;
+  color: white;
+}
+.text-color{
+  background-color: rgb(240, 235, 235);
+}
+
+.read-more{
+  width: 90px;
+  height: 40px;
+  border: none;
+  background-color: rgb(214, 210, 210);
+}
+.image-contact{
+  position: relative;
+  width: 100%;
+ 
+
+  
+}
+.contact-image{
+  width: 100%;
+  height: 1035px;
+}
+.hover-property{
+  position: absolute;
+  background: linear-gradient(rgb(0,0,0,0.6)50%, rgb(0,0,0,0.6)50%);
+  height: 1035px;
+  width: 100%;
+  top: 0;
+}
